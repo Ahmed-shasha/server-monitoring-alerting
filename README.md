@@ -1,4 +1,3 @@
-Project Name:
 Server Monitoring & Alerting System
 
 Tools:
